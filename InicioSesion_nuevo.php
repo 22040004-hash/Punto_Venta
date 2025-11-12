@@ -49,8 +49,4 @@ if (isset($_POST['usuario']) && isset($_POST['Contraseña'])) {
             header("Location: Index.php?error=Usuario o contraseña incorrectos");
             exit();
         }
-    }
-} else {
-    header("Location: Index.php");
-    exit();
-}
+
