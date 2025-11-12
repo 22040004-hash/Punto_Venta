@@ -1,0 +1,136 @@
+/* ======== ESTILOS POS ======== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #1c1c28;
+    color: #f1f1f1;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #252538;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #4dd0e1;
+}
+
+header h1 {
+    margin: 0;
+    color: #4dd0e1;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+section {
+    background: #2a2a3f;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    color: #f1f1f1;
+}
+
+section h2 {
+    margin-top: 0;
+    color: #81d4fa;
+}
+
+input, select, button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+input, select {
+    background: #1e1e2e;
+    color: #fff;
+    border: 1px solid #4dd0e1;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border: 1px solid #81d4fa;
+    box-shadow: 0 0 5px #4dd0e1;
+}
+
+button {
+    background: #4dd0e1;
+    color: #1c1c28;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #81d4fa;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(129, 212, 250, 0.5);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    color: #fff; /* Asegura que las letras sean visibles */
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #35354d;
+    color: #81d4fa;
+}
+
+td {
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background: #1e1e2e;
+}
+
+tr:hover {
+    background: #2e2e44;
+}
+
+.total {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.btn-pagar {
+    background: #66bb6a;
+    color: #fff;
+}
+
+.btn-pagar:hover {
+    background: #81c784;
+}
+
+
+#ticket {
+    display: none;
+    background: #252538;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    color: #f1f1f1; /* Letras claras */
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

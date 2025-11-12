@@ -1,0 +1,154 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* Fondo con degradado azul oscuro */
+body {
+    background: linear-gradient(135deg, #0a0f1f, #001f3f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Contenedor del formulario */
+form {
+    background: #0e1626;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0, 102, 255, 0.4);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Título */
+form h2 {
+    text-align: center;
+    color: #1e90ff;
+    font-size: 28px;
+    margin-bottom: 8px;
+    font-family: 'Pacifico', cursive;
+}
+
+/* Subtítulo */
+form p {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+/* Contenedor de inputs */
+.input-wrapper {
+    margin-bottom: 20px;
+}
+
+/* Campos de entrada */
+.input-wrapper input {
+    width: 100%;
+    padding: 12px 15px;
+    background: #1a2238;
+    color: #e0e0e0;
+    border: 2px solid #1e90ff;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Placeholder */
+.input-wrapper input::placeholder {
+    color: #bbb;
+}
+
+/* Efecto al enfocar */
+.input-wrapper input:focus {
+    border-color: #00bfff;
+    box-shadow: 0 0 8px rgba(30, 144, 255, 0.5);
+    outline: none;
+}
+
+/* Botones */
+.btn {
+    flex: 1;
+    text-align: center;
+    background: linear-gradient(135deg, #0072ff, #00c6ff);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    transform: scale(1.05);
+}
+
+/* Botón secundario */
+.btn-secondary {
+    background: #333;
+    color: #ccc;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #444;
+    color: #fff;
+}
+
+/* Mensajes */
+.error, .success {
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.error {
+    background-color: rgba(255, 51, 51, 0.2);
+    color: #ff4c4c;
+    border: 1px solid #ff4c4c;
+}
+
+.success {
+    background-color: rgba(0, 255, 127, 0.15);
+    color: #00ff7f;
+    border: 1px solid #00ff7f;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    form {
+        padding: 30px 20px;
+    }
+
+    .btn, .btn-secondary {
+        font-size: 14px;
+        padding: 10px;
+    }
+}

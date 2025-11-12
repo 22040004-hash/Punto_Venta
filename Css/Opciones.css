@@ -1,0 +1,148 @@
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #061426 0%, #0b233f 50%, #071428 100%);
+    color: #e6eef8;
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+    margin-top: 40px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+}
+
+/* Tarjeta principal */
+.card {
+    background-color: #101820;
+    border: 2px solid #1e90ff;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(30, 144, 255, 0.2);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0 40px rgba(30, 144, 255, 0.4);
+}
+
+/* Título principal */
+h1 {
+    color: #8fcbff;
+    font-weight: 700;
+    font-size: 2.1rem;
+    text-shadow: 0 4px 18px rgba(16, 88, 144, 0.15);
+}
+
+/* Header personalizado */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(3,18,56,0.35);
+    margin-bottom: 18px;
+}
+ .topbar .brand {
+    display:flex; align-items:center; gap:12px;
+}
+ .topbar .brand h1 { margin:0; font-size:1.25rem; color:#dff4ff; }
+
+/* Tarjetas individuales */
+.option-card {
+    border: 1px solid #1e90ff;
+    border-radius: 15px;
+    background-color: #0a1420;
+    box-shadow: 0 0 15px rgba(30, 144, 255, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 18px;
+    height: 100%;
+}
+
+.option-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(30, 144, 255, 0.4);
+}
+
+/* Iconos de las opciones */
+.option-icon {
+    font-size: 45px;
+    color: #1e90ff;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.option-card:hover .option-icon {
+    transform: scale(1.15);
+    color: #4aa3ff;
+}
+
+/* Títulos y texto dentro de las tarjetas */
+.option-card h3 {
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.option-card p {
+    color: #cccccc;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* Botones */
+.btn-primary {
+    background: #1e90ff;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background: #4aa3ff;
+    transform: scale(1.05);
+}
+
+.btn-outline-light-custom {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.12);
+    color: #e6eef8;
+}
+.btn-outline-light-custom:hover {
+    background: rgba(255,255,255,0.04);
+}
+
+.btn-danger {
+    background-color: #d32f2f;
+    border: none;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-danger:hover {
+    background-color: #ff3b3b;
+    transform: scale(1.05);
+}
+
+/* En pantallas pequeñas */
+@media (max-width: 768px) {
+    h1 {
+        text-align: center;
+        font-size: 1.7rem;
+    }
+
+    .option-card {
+        margin-bottom: 20px;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+    }
+    .topbar { flex-direction: column; gap:8px; align-items: stretch; }
+}

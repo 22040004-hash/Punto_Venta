@@ -1,0 +1,98 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #000000, #0a0a0a);
+  color: #e0e0e0;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background: linear-gradient(90deg, #001f3f, #003366);
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  border-bottom: 3px solid #007bff;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 1.1rem;
+}
+
+.card {
+  border-radius: 15px;
+  background: #111111;
+  border: 1px solid #007bff;
+  color: #e0e0e0;
+}
+
+/* === TABLA === */
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  color: #e0e0e0;
+}
+
+.table-header {
+  background-color: #003d99;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table th, .table td {
+  border: 1px solid #004080; /* Bordes visibles azul oscuro */
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #0d0d0d; /* Fila par más clara */
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #121212; /* Fila impar */
+}
+
+.table tbody tr:hover {
+  background-color: #0b1f3a; /* Hover azul */
+  transition: 0.3s ease;
+}
+
+/* === BOTÓN DE CERRAR SESIÓN === */
+.btn-logout {
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 500;
+  transition: 0.3s;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+.btn-logout:hover {
+  background-color: #0056b3;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.8);
+}
+
+/* === AJUSTES RESPONSIVE === */
+@media (max-width: 768px) {
+  .table th, .table td {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+}
